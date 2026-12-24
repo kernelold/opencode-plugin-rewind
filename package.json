@@ -1,0 +1,32 @@
+{
+  "name": "opencode-plugin-rewind",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Independent SQLite3 session archive, LLM context snapshot recorder, and rewind/analysis plugin for OpenCode V2",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kernelold/opencode-plugin-rewind.git"
+  },
+  "exports": {
+    ".": "./index.ts",
+    "./tui": "./tui.ts",
+    "./rpc": "./rpc.ts"
+  },
+  "bin": {
+    "opencode-rewind": "./cli.mjs"
+  },
+  "files": [
+    "index.ts",
+    "tui.ts",
+    "rpc.ts",
+    "db.ts",
+    "cli.mjs",
+    "compact.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
